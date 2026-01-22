@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Assistant</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2 class="logo">AI BOT</h2>
+      <p class="tagline">Industry-Ready Assistant</p>
+
+      <div class="info-box">
+        <p><strong>Status:</strong> Online</p>
+        <p><strong>Mode:</strong> AI + Rules</p>
+      </div>
+    </aside>
+
+    <!-- Chat Section -->
+    <main class="chat-container">
+
+      <header class="chat-header">
+        <h3>Smart Assistant</h3>
+        <span class="status-dot"></span>
+      </header>
+
+      <section class="chat-messages" id="chatMessages">
+        <div class="message bot">
+          <div class="bubble">
+            Hello! I’m your AI assistant. How can I help you today?
+          </div>
+        </div>
+      </section>
+<!-- <footer class="chat-input-area">
+  
+  <!- Voice / Audio Button -->
+  <!-- <button id="micBtn" title="Speak">
+    🎙️
+
+  </button> -->
+
+  <!-- Text Input -->
+  <!-- <input 
+    type="text" 
+    id="userInput" 
+    placeholder="Type or speak your message..." 
+    autocomplete="off"
+  /> -->
+
+  <!-- Send Button -->
+  <!-- <button id="sendBtn">Send</button>
+
+</footer> --> 
+<footer class="chat-input-area">
+
+  <!-- Add / Attach Button -->
+  <button id="addBtn" title="Add attachment">
+    +
+  </button>
+
+  <!-- Hidden File Input -->
+  <input 
+    type="file"
+    id="fileInput"
+    hidden
+    multiple
+    accept="image/*,.pdf,.doc,.docx,.txt"
+  />
+
+  <!-- Voice / Audio Button -->
+  <button id="micBtn" title="Speak">
+    🎙️
+  </button>
+
+  <!-- Text Input -->
+  <input 
+    type="text" 
+    id="userInput" 
+    placeholder="Type or speak your message..." 
+    autocomplete="off"
+  />
+
+  <!-- Send Button -->
+  <button id="sendBtn">Send</button>
+
+</footer>
+
+<!-- File Preview Area -->
+<div id="filePreview"></div>
+
+
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
